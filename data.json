@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-07",
     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf8IF-vu-NSQ50XLz9dJ-RuscZHhS7TW9gipp_DTkRrV3_APQ/viewform",
     "formEmbed": "https://docs.google.com/forms/d/e/1FAIpQLSf8IF-vu-NSQ50XLz9dJ-RuscZHhS7TW9gipp_DTkRrV3_APQ/viewform?embedded=true"
   },
@@ -59,6 +59,14 @@
     "month": ""
   },
   "ideas": [
+    {
+      "id": "q8",
+      "text": "А Тайный Санта на Новый год будет?",
+      "date": "2026-12-07",
+      "status": "declined",
+      "answer": "Извини, но Тайного Санту каждый класс решает вместе со своим классным руководителем, так что это нужно обсудить с учителями.",
+      "answerDate": "2026-12-07"
+    },
     {
       "id": "q7",
       "text": "Давайте побольше творческих праздников и конкурсов.",
