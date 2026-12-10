@@ -115,12 +115,18 @@ def handle(msg, st):
 
 
 def run():
-    tg("deleteWebhook")
-    tg("setMyCommands", commands=[
-        {"command": "start", "description": "Начать"},
-        {"command": "help", "description": "Как пользоваться ботом"},
-        {"command": "site", "description": "Сайт «Открытый отчёт»"},
-    ])
+    for attempt in range(10):
+        try:
+            tg("deleteWebhook")
+            tg("setMyCommands", commands=[
+                {"command": "start", "description": "Начать"},
+                {"command": "help", "description": "Как пользоваться ботом"},
+                {"command": "site", "description": "Сайт «Открытый отчёт»"},
+            ])
+            break
+        except Exception as e:
+            print("startup failed:", e, flush=True)
+            time.sleep(5)
     st = load_state()
     print("bot started", flush=True)
     while True:
